@@ -950,7 +950,9 @@ h4 {
   font: inherit;
 }
 footer {
+  flex-wrap: wrap;
   justify-content: space-between;
+  gap: 10px 16px;
   padding-block: 22px;
 }
 footer > a:last-child {
